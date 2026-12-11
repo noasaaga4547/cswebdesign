@@ -16,7 +16,7 @@
                     <a href="finalproject.html">Home</a>
                     <a href="finalfood.html">Food</a>
                     <a href="finalculture.html">Culture</a>
-                    <a href="finalplaces.html">Places</a>
+                    <a href="finalvisit.html">Visit</a>
                     <a href="finalreligion.html">Religion</a>
                     <a href="finalcontact.html">Contact</a>
                     
@@ -27,29 +27,29 @@
         </div>
         <main>
             <form class="form" action="submit_form.php" method="post">
-                <label for="name">Name:</label><br>
-                <input type="text" id="name" name="name"><br>
-                <label for="email">Email:</label><br>
-                 <input type="email" id="email" name="email"><br>
-                 <label for="phone">Phone Number:</label><br>
-                <input type="tel" id="phone" name="phone"><br>
-                <label for="age">Age:</label><br>
-                <input type="number" id="age" name="age"><br>
-                <label for="gender">Gender:</label><br>
-                <select id="gender" name="gender">
-                    <option value="male">Male</option>
-                    <option value="female">Female</option>
-                    <option value="other">Other</option>
-                </select><br>
-                <label for="travelers">Number of Travelers:</label><br>
-                <input type="number" id="travelers" name="travelers"><br>
-                <label for="from">Traveling From:</label><br>
-                <input type="text" id="from" name="from"><br>
-                <label for="dates">Travel Dates:</label><br>
-                <input type="date" id="dates" name="dates"><br>
-                <label for="reason">Why You Want to Visit:</label><br>
-                <textarea id="reason" name="reason"></textarea><br>
-                <input type="submit" value="Submit">
+                <label class="contact-label" for="name">Name:</label><br>
+                <input class="contact-input" type="text" id="name" name="name"><br>
+                <label class="contact-label" for="email">Email:</label><br>
+                 <input class="contact-input" type="email" id="email" name="email"><br>
+                 <label class="contact-label" for="phone">Phone Number:</label><br>
+                <input class="contact-input" type="tel" id="phone" name="phone"><br>
+                <label class="contact-label" for="age">Age:</label><br>
+                <input class="contact-input" type="number" id="age" name="age"><br>
+                <label class="contact-gender" for="gender">Gender:</label><br>
+                <input type="radio" class="contact-gender" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" class="contact-gender" id="female" name="gender" value="female">
+                <label for="female">Female</label><br>
+               <label class="contact-label" for="travelers">Number of Travelers:</label><br>
+                <input class="contact-input" type="number" id="travelers" name="travelers"><br>
+                <label class="contact-label" for="from">Traveling From:</label><br>
+                <input class="contact-input" type="text" id="from" name="from"><br>
+                <label class="contact-label" for="dates">Travel Dates:</label><br>
+                <input class="contact-input" type="date" id="dates" name="dates"><br>
+                <label class="contact-label" for="reason">Why You Want to Visit:</label><br>
+                <textarea class="contact-input" id="reason" name="reason"></textarea><br>
+                <input class ="submit" type="submit" value="Submit">
+                
 
         </main>
     

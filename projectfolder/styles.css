@@ -7,14 +7,38 @@ figcaption{
 h1{
     text-align: center;
     font-weight: normal;
+    text-transform: uppercase;
+    text-shadow: 20cm;
+    color: aliceblue;
     
     
+}
+nav ul :hover{
+    color: rgb(0, 102, 255);
 }
 p{
     line-height: 1.5;
     font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
 
 }
 nav ul li{
-    text-transform: uppercase;
+    align-self: start;lign: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.card main{
+    height: fit-content;
+    width: auto;
+    padding: 0%;
+    border: 0cap;
+    border-radius: round;
+    box-shadow: inset;
+}
+header{
+    background-image: url(sauniatu.jpg)
+}
+.wrapper{
+    width: 860px;
+    margin: 0 auto;
 }
