@@ -4,29 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="forms.css">
 </head>
 <body>
-    <form action="forminclass.html" method="post">
-        <label>Name</label>
-        <input type="text"><br><br>
-        <label>Email</label>
-        <input type="email"><br><br>
-        <label>Gender</label>
-        <input type="radio" name="gender">male
-        <input type="radio" name="gender">female<br><br>
-        <label>Favorite Class</label>
-        <select name="class">
-            <option>Choose a class</option>
-            <option>Math</option>
-            <option>Science</option>
-            <option>English</option>
-            <option>History</option> 
-        </select>
-        <br><br>
-        <label>Message</label><br>
-        <textarea></textarea><br><br>
-        <input type="submit" value="Submit">
-    
-    </form>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Contact Information</legend>
+
+      <div class="field">
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="full-name" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </div>
+
+      <div class="checkbox-field">
+        <input type="checkbox" id="updates" name="updates">
+        <label for="updates">Send me updates</label>
+      </div>
+
+      <button type="submit">Submit</button>
+    </fieldset>
+  </form>
 </body>
 </html>
