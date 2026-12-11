@@ -1,0 +1,97 @@
+nav {
+  display: flex;
+  justify-content: space-around; 
+  background-color: #333;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+nav a:hover {
+  background-color: orange;
+  color: black;
+  border-radius: 5px;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.card img {
+  width: 100%; 
+  height: auto;
+  border-radius: 5px;
+}
+body {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "aside main"
+    "footer footer";
+  gap: 15px;
+  margin: 0;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+}
+
+header { grid-area: header; 
+}
+nav    { grid-area: nav; 
+}
+aside  {
+  grid-area: aside;
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 8px;
+}
+main   { grid-area: main;
+}
+footer { grid-area: footer; 
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #222;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+}
+
+nav a:hover {
+  background-color: #ff9800;
+  color: #111;
+  border-radius: 5px;
+}
+footer {
+  grid-area: footer; 
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 10px;
+  background-color: #f4f4f4;
+  padding: 15px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #333;
+}
